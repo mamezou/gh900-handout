@@ -1,3 +1,5 @@
+> **このリポジトリは 2026-11-18 に [training-demos の github/gh900/handout](https://github.com/mamezou/training-demos/tree/main/github/gh900/handout) へ移しました。** これからの更新は移動先で行います。このリポジトリはアーカイブして、更新しません。
+
 # GH-900 GitHub Foundations 受講者向け配布資料
 
 研修で使う演習（GitHub Skills / Microsoft Learn）は英語です。このリポジトリに日本語の手順を置いています。
